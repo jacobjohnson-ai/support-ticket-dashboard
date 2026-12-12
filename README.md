@@ -2,7 +2,7 @@
 
 Every support ticket from my [AI Support Ticket Triage](https://github.com/jacobjohnson-ai/ai-ticket-triage-n8n) workflow is saved to a Postgres database, and a live dashboard shows the trends: how many tickets came in, what they were about, and which ones were urgent.
 
-**Live dashboard:** [jacobjohnson-ai.github.io](https://jacobjohnson-ai.github.io/#projects) (open "Support Ticket Dashboard")
+**Live dashboard:** https://jacobjohnson-ai.github.io/dashboard.html
 
 ![Dashboard](screenshots/live-dashboard.png)
 
